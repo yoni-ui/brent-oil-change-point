@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+.app { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+header { margin-bottom: 2rem; }
+header h1 { margin: 0 0 0.25rem; font-size: 1.75rem; }
+header p { margin: 0; opacity: 0.8; font-size: 0.95rem; }
+.filters { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.filters label { font-size: 0.85rem; }
+.filters input { padding: 0.5rem; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #e2e8f0; }
+.filters button { padding: 0.5rem 1rem; border-radius: 6px; background: #3b82f6; color: white; border: none; cursor: pointer; }
+.filters button:hover { background: #2563eb; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.card { background: #1e293b; padding: 1rem; border-radius: 8px; border: 1px solid #334155; }
+.card span { display: block; font-size: 0.8rem; opacity: 0.8; margin-bottom: 0.25rem; }
+.card strong { font-size: 1.1rem; }
+.card.highlight { border-color: #3b82f6; background: #1e3a5f; }
+.chart { background: #1e293b; padding: 1.5rem; border-radius: 10px; margin-bottom: 2rem; border: 1px solid #334155; }
+.chart h2 { margin: 0 0 1rem; font-size: 1.1rem; }
+.events { margin-bottom: 2rem; }
+.events h2 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.events p { margin: 0 0 0.75rem; font-size: 0.9rem; opacity: 0.8; }
+.event-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.event-list button { padding: 0.5rem 0.75rem; border-radius: 6px; background: #334155; color: #e2e8f0; border: 1px solid #475569; cursor: pointer; text-align: left; font-size: 0.85rem; max-width: 220px; }
+.event-list button:hover { background: #475569; }
+.event-list button.active { background: #22c55e; border-color: #22c55e; color: #0f172a; }
+.event-list .date { display: block; font-size: 0.75rem; opacity: 0.9; }
+.event-list .name { font-weight: 600; }
+.event-list .cat { font-size: 0.75rem; opacity: 0.7; }
+.load, .err { padding: 2rem; text-align: center; }
+.err { color: #f87171; }

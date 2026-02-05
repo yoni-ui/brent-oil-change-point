@@ -1,0 +1,31 @@
+# Birhan Energies - Change Point Analysis Project
+# Python 3.9+
+
+# Data & Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Bayesian Modeling
+pymc>=5.0.0
+arviz>=0.15.0
+pytensor>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Jupyter
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# Backend
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Time series
+statsmodels>=0.14.0
+
+# Utilities
+python-dotenv>=1.0.0
